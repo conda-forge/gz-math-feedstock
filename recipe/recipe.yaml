@@ -1,5 +1,5 @@
 context:
-  version: "8.4.0"
+  version: "8.5.0"
   major_version: "8"
   component_name: "math"
   component_version: "math8"
@@ -14,12 +14,10 @@ recipe:
 
 source:
   - url: "https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz"
-    sha256: "36002123cd6383bf70309f744571a1d70c699d2c0af16446d4f81f4e20623736"
-    patches:
-      - 840.patch
+    sha256: "2a6b970aa258e7131aca998486b5f2679176dc3fc666c551c81b2544b89981b4"
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
@@ -36,7 +34,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
         - cmake
-        - pkg-config
+        - pkgconf
         - ninja
         # INTEGRATION_ExamplesBuild_TEST requires the use of Make
         - if: not win
@@ -78,7 +76,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
         - cmake
-        - pkg-config
+        - pkgconf
         - ninja
         - if: build_platform != target_platform
           then:
