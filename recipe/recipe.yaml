@@ -130,7 +130,4 @@ about:
 
 extra:
   recipe-maintainers:
-    - wolfv
-    - traversaro
-    - j-rivero
     - conda-forge/gz-sim
