@@ -36,7 +36,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
         - cmake
-        - pkg-config
+        - pkgconf
         - ninja
         # INTEGRATION_ExamplesBuild_TEST requires the use of Make
         - if: not win
@@ -78,7 +78,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
         - cmake
-        - pkg-config
+        - pkgconf
         - ninja
         - if: build_platform != target_platform
           then:
